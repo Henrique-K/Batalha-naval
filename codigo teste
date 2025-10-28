@@ -1,0 +1,17 @@
+//if x + (3*b) <= 10
+
+/*  int sizearray = sizeof(navio_1)/4;
+    printf("%d\n\n",sizearray);
+*/
+
+/*
+tabuleiro[5][5] = Habi[0][0]
+tabuleiro[5][6] = Habi[0][1]
+tabuleiro[5][7] = Habi[0][2]
+tabuleiro[6][5] = Habi[1][0]
+tabuleiro[6][6] = Habi[1][1]
+tabuleiro[6][7] = Habi[1][2]
+tabuleiro[7][5] = Habi[2][0]
+tabuleiro[7][6] = Habi[2][1]
+tabuleiro[7][7] = Habi[2][2]
+*/
